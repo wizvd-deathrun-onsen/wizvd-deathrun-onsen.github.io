@@ -91,9 +91,10 @@
         "ja": null
       }
     },
-    "bond": null,
+    "bond": "str",
     "contributors": [
-      "刀疤熊"
+      "刀疤熊",
+      "saveme445"
     ],
     "verified": true
   },
