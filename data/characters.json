@@ -599,7 +599,7 @@
         "ja": null
       }
     },
-    "bond": null,
+    "bond": "agi",
     "contributors": [
       "Nightingale"
     ],
