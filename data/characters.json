@@ -1079,7 +1079,7 @@
         "ja": null
       }
     },
-    "bond": null,
+    "bond": "int",
     "contributors": [
       "渢雨嵐"
     ],
