@@ -1600,5 +1600,49 @@
       "win-x3413"
     ],
     "verified": true
+  },
+  {
+    "id": "hadmun",
+    "no": 2071,
+    "name": {
+      "zh": "哈德蒙",
+      "ja": "ハドムン"
+    },
+    "avatar": "assets/avatars/hadmun.webp",
+    "alignment": "neutral",
+    "element": "wind",
+    "rarity": null,
+    "dialogue": {
+      "option": null,
+      "answer": {
+        "zh": null,
+        "ja": null
+      }
+    },
+    "bond": null,
+    "contributors": [],
+    "verified": true
+  },
+  {
+    "id": "shamati",
+    "no": 2072,
+    "name": {
+      "zh": "沙瑪蒂",
+      "ja": "シャマティ"
+    },
+    "avatar": "assets/avatars/shamati.webp",
+    "alignment": "good",
+    "element": "water",
+    "rarity": null,
+    "dialogue": {
+      "option": null,
+      "answer": {
+        "zh": null,
+        "ja": null
+      }
+    },
+    "bond": null,
+    "contributors": [],
+    "verified": true
   }
 ]
