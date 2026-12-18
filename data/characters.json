@@ -1611,7 +1611,7 @@
     "avatar": "assets/avatars/hadmun.webp",
     "alignment": "neutral",
     "element": "wind",
-    "rarity": null,
+    "rarity": "named",
     "dialogue": {
       "option": null,
       "answer": {
@@ -1633,7 +1633,7 @@
     "avatar": "assets/avatars/shamati.webp",
     "alignment": "good",
     "element": "water",
-    "rarity": null,
+    "rarity": "legendary",
     "dialogue": {
       "option": null,
       "answer": {
