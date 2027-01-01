@@ -1613,14 +1613,16 @@
     "element": "wind",
     "rarity": "named",
     "dialogue": {
-      "option": null,
+      "option": 2,
       "answer": {
-        "zh": null,
+        "zh": "只有當事人才知道",
         "ja": null
       }
     },
     "bond": "fai",
-    "contributors": [],
+    "contributors": [
+      "冰雲霧雨"
+    ],
     "verified": true
   },
   {
