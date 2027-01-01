@@ -1619,7 +1619,7 @@
         "ja": null
       }
     },
-    "bond": null,
+    "bond": "fai",
     "contributors": [],
     "verified": true
   },
@@ -1641,7 +1641,7 @@
         "ja": null
       }
     },
-    "bond": null,
+    "bond": "fai",
     "contributors": [],
     "verified": true
   }
